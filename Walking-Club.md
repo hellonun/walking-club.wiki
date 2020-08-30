@@ -2,12 +2,15 @@
 
 Computational Movement Research
 
+**[Sign-up sheet](https://docs.google.com/spreadsheets/d/1nEL9MEl7p9sKy3CJvL0K_NzRsN3UuoQgSoA4MyIgHgs/edit?usp=sharing)**
+
 ### What is it?
 * Outdoor live performance research
 * Meet outdoors 1.5 hours / week
-* Walking & movement exercises with computational instructions
+* Walking / movement exercises with computational instructions
 * Position tracking using drone camera
 * Sound feedback 
+* Experimental, no experience required
 
 ### Why are we doing it?
 * Think about code in terms of bodies and movement in space
