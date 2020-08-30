@@ -26,7 +26,7 @@ Computational Movement Research
 
 ### People
 * Contact: nt1475@nyu.edu (Nun)
-* Residents: Nun
+* Resident: Nun
 * Advisor: Mimi Yin
 
 
