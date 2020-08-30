@@ -1,4 +1,3 @@
-# Walking Club 
 Computational Movement Research
 
 ### What is it?
