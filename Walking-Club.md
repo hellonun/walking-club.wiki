@@ -1,0 +1,31 @@
+# Walking Club 
+Computational Movement Research
+
+### What is it?
+* Outdoor live performance research
+* Meet outdoors 1.5 hours / week
+* Walking & movement exercises with computational instructions
+* Position tracking using drone camera
+* Sound feedback 
+
+### Why are we doing it?
+* Think about code in terms of bodies and movement in space
+* Embodying code
+
+### Meet-ups
+* Friday 13.30-15.00
+* [Open spaces](https://goo.gl/maps/KNj2vEY7R2TzT8iK8): Cadman Plaza, Fort Greene Park, Dean Playground, Prospect Park, Floyd Bennett Field
+* Strict social distancing
+
+### Resources
+* [Example walking exercise instructions](https://docs.google.com/document/d/1lREYlY8bamXGZSrGtFnDKR2oMcH_iKjzs_-HKKRXVeo/edit?usp=sharing)
+* [Example drone footage](https://drive.google.com/drive/folders/1xRxqtMcxwvMtwnFqoaANiz5yyrrAyd_e?usp=sharing)
+* [Example drone tracking video](https://vimeo.com/448960965) (use earphones)
+* [Example sound feedback sketch](https://editor.p5js.org/hellonun/present/8WOsx-1vz) (use earphones, navigate using arrow keys)
+
+### People
+* Contact: nt1475@nyu.edu (Nun)
+* Residents: Nun
+* Advisor: Mimi Yin
+
+
