@@ -1,3 +1,5 @@
+![](https://drive.google.com/uc?export=view&id=1cCBgsP6Z6pIP_Jk8WoplNBgJwT_72ZJy)
+
 Computational Movement Research
 
 ### What is it?
