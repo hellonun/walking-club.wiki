@@ -21,6 +21,7 @@ Computational Movement Research
 ### Meet-ups
 * Friday 13.30-15.00 - Starting September 11
 * [Open spaces](https://goo.gl/maps/KNj2vEY7R2TzT8iK8): Cadman Plaza, Fort Greene Park, Dean Playground, Prospect Park, Floyd Bennett Field
+* Also possible in other locations if people are willing to travel
 * Strict social distancing
 
 ![](https://drive.google.com/uc?export=view&id=1jGiAUXVX9UJYO0jcBjkwf7tYDlUULMFq)
