@@ -9,6 +9,7 @@ Computational Movement Research
 * Meet outdoors 1.5 hours / week
 * Walking / movement exercises with computational instructions
 * Position tracking using drone camera
+* Other CV (computer vision) techniques related to movement tracking
 * Sound feedback 
 * Experimental, no experience required
 
