@@ -14,6 +14,16 @@ Computational Movement Research in Outdoor Space
 * Experimental, no experience required
 * Possibly a club performance at the end of the semester 
 
+### What we'll explore
+* Choreographing from a top-down view in relation to space
+* Technological interventions that can be done
+
+### Tools we'll be using
+* p5.js
+* WebSockets
+* Some CV techniques
+* Other live coding stuff in the future 
+
 ### Why are we doing it?
 * Think about code in terms of bodies and movement in space
 * Embodying code
@@ -28,6 +38,7 @@ Computational Movement Research in Outdoor Space
 
 ### Remote Participation!
 * Video footage will be shared for experiments
+* Choreograph ideas prior / after each weeks session
 * If there's enough people in other locations we can have remote segments as well (e.g. Shanghai segment)
 
 ### Resources
