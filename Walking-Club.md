@@ -12,7 +12,7 @@ Computational Movement Research
 * Other CV (computer vision) techniques related to movement tracking
 * Sound feedback
 * Experimental, no experience required
-* Possibly a club performance at the end of the semester
+* Possibly a club performance at the end of the semester 
 
 ### Why are we doing it?
 * Think about code in terms of bodies and movement in space
@@ -35,5 +35,3 @@ Computational Movement Research
 * Contact: nt1475@nyu.edu (Nun)
 * Residents: Nun, Yuguang
 * Advisor: Mimi Y
-
-
