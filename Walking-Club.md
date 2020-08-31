@@ -10,7 +10,7 @@ Computational Movement Research
 * Walking / movement exercises with computational instructions
 * Position tracking using drone camera
 * Other CV (computer vision) techniques related to movement tracking
-* Sound feedback 
+* Sound feedback
 * Experimental, no experience required
 
 ### Why are we doing it?
