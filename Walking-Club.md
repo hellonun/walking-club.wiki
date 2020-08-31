@@ -24,6 +24,7 @@ Computational Movement Research in Outdoor Space
 * Have fun in outdoor space!
 
 ### Tools we'll be using
+* drone
 * p5.js
 * WebSockets
 * Some CV techniques
