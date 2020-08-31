@@ -20,6 +20,7 @@ Computational Movement Research
 * Friday 13.30-15.00
 * [Open spaces](https://goo.gl/maps/KNj2vEY7R2TzT8iK8): Cadman Plaza, Fort Greene Park, Dean Playground, Prospect Park, Floyd Bennett Field
 * Strict social distancing
+
 ![](https://drive.google.com/uc?export=view&id=1jGiAUXVX9UJYO0jcBjkwf7tYDlUULMFq)
 
 ### Resources
