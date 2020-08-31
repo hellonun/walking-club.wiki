@@ -26,6 +26,10 @@ Computational Movement Research
 
 ![](https://drive.google.com/uc?export=view&id=1jGiAUXVX9UJYO0jcBjkwf7tYDlUULMFq)
 
+### Remote Participation!
+* Video footage will be shared for experiments
+* If there's enough people in other locations we can have remote segments as well (e.g. Shanghai segment)
+
 ### Resources
 * [Example walking exercise instructions](https://docs.google.com/document/d/1lREYlY8bamXGZSrGtFnDKR2oMcH_iKjzs_-HKKRXVeo/edit?usp=sharing)
 * [Example drone footage](https://drive.google.com/drive/folders/1xRxqtMcxwvMtwnFqoaANiz5yyrrAyd_e?usp=sharing)
