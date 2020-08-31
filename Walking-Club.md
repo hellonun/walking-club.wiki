@@ -1,6 +1,6 @@
 ![](https://drive.google.com/uc?export=view&id=1cCBgsP6Z6pIP_Jk8WoplNBgJwT_72ZJy)
 
-Computational Movement Research
+Computational Movement Research in Outdoor Space
 
 **[Sign-up sheet](https://docs.google.com/spreadsheets/d/1nEL9MEl7p9sKy3CJvL0K_NzRsN3UuoQgSoA4MyIgHgs/edit?usp=sharing)**
 
