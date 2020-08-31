@@ -29,7 +29,7 @@ Computational Movement Research in Outdoor Space
 * Embodying code
 
 ### Meet-ups
-* Friday 13.30-15.00 - Starting September 11
+* Friday 13.30-15.00 - Starting September 11 (Tentative)
 * [Open spaces](https://goo.gl/maps/KNj2vEY7R2TzT8iK8): Cadman Plaza, Fort Greene Park, Dean Playground, Prospect Park, Floyd Bennett Field
 * Also possible in other locations if people are willing to travel
 * Strict social distancing
