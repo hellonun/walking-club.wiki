@@ -18,15 +18,16 @@ Computational Movement Research in Outdoor Space
 * Choreographing from a top-down view in relation to space
 * Technological interventions that can be done
 
+### Why are we doing it?
+* Think about code in terms of bodies and movement in space
+* Embodying code
+* Have fun in outdoor space!
+
 ### Tools we'll be using
 * p5.js
 * WebSockets
 * Some CV techniques
 * Other live coding stuff in the future 
-
-### Why are we doing it?
-* Think about code in terms of bodies and movement in space
-* Embodying code
 
 ### Meet-ups
 * Friday 13.30-15.00 - Starting September 11 (Tentative)
