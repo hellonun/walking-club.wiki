@@ -9,10 +9,10 @@ Computational Movement Research in Outdoor Space
 * Meet outdoors 1.5 hours / week
 * Walking / movement exercises with computational instructions
 * Position tracking using drone camera
-* Other CV (computer vision) techniques related to movement tracking
+* CV (computer vision) techniques
 * Sound feedback
 * Experimental, no experience required
-* Possibly a club performance at the end of the semester 
+* Performance at the end of the semester (maybe)
 
 ### What we'll explore
 * Choreographing from a top-down view in relation to space
@@ -21,27 +21,25 @@ Computational Movement Research in Outdoor Space
 ### Why are we doing it?
 * Think about code in terms of bodies and movement in space
 * Embodying code
-* Have fun in outdoor space!
+* Be outdoors
 
 ### Tools we'll be using
 * drone
 * p5.js
 * WebSockets
-* Some CV techniques
-* Other live coding stuff in the future 
+* CV (computer vision) techniques
 
 ### Meet-ups
-* Friday 13.30-15.00 - Starting September 11 (Tentative)
+* Friday 13.30-15.00 - Starting September 18 
 * [Open spaces](https://goo.gl/maps/KNj2vEY7R2TzT8iK8): Cadman Plaza, Fort Greene Park, Dean Playground, Prospect Park, Floyd Bennett Field
-* Also possible in other locations if people are willing to travel
 * Strict social distancing
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3daGOsKrXWOVHuVaaNvO9fwkqIP06Jq8qRLVqb_B7SGhKKcbPLR-1VTk1obb5v4VE0f9uTL1A9HbDLQqBGV3B-Xje8DeK_DC1QCxREsRRYQWJnhGvh2kCkH6r1Ycx9CbcnJ8N5K06YcmatZ_xI5luqH=w600-h400-no)
 
-### Remote Participation!
-* Video footage will be shared for experiments
-* Choreograph ideas prior / after each weeks session
-* If there's enough people in other locations we can have remote segments as well (e.g. Shanghai segment)
+### Remote participation
+* Video footages will be shared for experiments
+* Choreograph ideas prior to / after each week's session
+* If there are enough people in other locations we can have remote segments as well (e.g. Shanghai segment)
 
 ### Resources
 * [Example walking exercise instructions](https://docs.google.com/document/d/1lREYlY8bamXGZSrGtFnDKR2oMcH_iKjzs_-HKKRXVeo/edit?usp=sharing)
