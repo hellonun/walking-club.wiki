@@ -1,4 +1,4 @@
-![](https://drive.google.com/uc?export=view&id=1cCBgsP6Z6pIP_Jk8WoplNBgJwT_72ZJy)
+![](https://lh3.googleusercontent.com/pw/ACtC-3exggaivH1vqsHuN2pwlkbFZFmRThnRCmZ_8-VuscuWrrMmjiC3j8VLoqUNp2p1anw2yHigzEHmZXMp2hFH7NYPrdIUsw806R29h2zlQI5UhqZ8tHGVgA6LrZzUe8ctxebYJwWmBEZbpeN39onQ1SL5=s400-no)
 
 Computational Movement Research in Outdoor Space
 
@@ -36,7 +36,7 @@ Computational Movement Research in Outdoor Space
 * Also possible in other locations if people are willing to travel
 * Strict social distancing
 
-![](https://drive.google.com/uc?export=view&id=1jGiAUXVX9UJYO0jcBjkwf7tYDlUULMFq)
+![](https://lh3.googleusercontent.com/pw/ACtC-3daGOsKrXWOVHuVaaNvO9fwkqIP06Jq8qRLVqb_B7SGhKKcbPLR-1VTk1obb5v4VE0f9uTL1A9HbDLQqBGV3B-Xje8DeK_DC1QCxREsRRYQWJnhGvh2kCkH6r1Ycx9CbcnJ8N5K06YcmatZ_xI5luqH=w600-h400-no)
 
 ### Remote Participation!
 * Video footage will be shared for experiments
