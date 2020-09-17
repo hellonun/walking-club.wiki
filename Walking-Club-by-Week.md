@@ -4,7 +4,6 @@ What do you want to do?
 - Walk: execute, feel
 - Instruction: directing
 - Tech: system, sound feedback (composition) , instruction feedback (choreography)
-
     
 **TIMELINE**
 * Week 1 (Sep 18) - Instruction  
