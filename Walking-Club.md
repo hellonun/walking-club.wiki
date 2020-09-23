@@ -6,7 +6,7 @@ Computational Movement Research in Outdoor Space
 
 ### What is it?
 * Outdoor live performance research - mass-scale interaction
-* Meet outdoors 1.5 hours / week
+* Meet outdoors 1 hours / week
 * Walking / movement exercises with computational instructions
 * Position tracking using drone camera
 * CV (computer vision) techniques
@@ -30,7 +30,7 @@ Computational Movement Research in Outdoor Space
 * CV (computer vision) techniques
 
 ### Meet-ups
-* Friday 13.30-15.00 - Starting September 18 
+* Friday 14.00-15.00 - Starting September 18 
 * [Open spaces](https://goo.gl/maps/KNj2vEY7R2TzT8iK8): Cadman Plaza, Fort Greene Park, Dean Playground, Prospect Park, Floyd Bennett Field
 * Strict social distancing
 
